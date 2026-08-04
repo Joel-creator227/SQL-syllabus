@@ -20,7 +20,7 @@ Student_ID	Name	Age
 101	Rahul	20
 102	Priya	21
 
-##To display all student records:##
+**To display all student records:**
 
 SELECT * FROM Student;
 Features of SQL
@@ -29,7 +29,7 @@ Standard language (ANSI/ISO)
 Works with most relational databases
 Fast and efficient
 Supports large amounts of data
-Used in Data Analysis, Web Development, Banking, Healthcare, and E-commerce
+Used in Data Analysis, Web Development, Banking, Healthcare, and E-commerce ---
 
 
 
