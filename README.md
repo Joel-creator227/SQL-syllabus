@@ -5,6 +5,7 @@
 SQL (Structured Query Language) is a standard programming language used to create, store, retrieve, update, and manage data in a relational database.
 
 SQL is used to:
+
 *Create databases and tables
 Insert data
 Retrieve data
@@ -19,7 +20,7 @@ Student_ID	Name	Age
 101	Rahul	20
 102	Priya	21
 
-To display all student records:
+##To display all student records:##
 
 SELECT * FROM Student;
 Features of SQL
