@@ -1,12 +1,11 @@
 # SQL-syllabus
 
-SQL
+**SQL**
 
 SQL (Structured Query Language) is a standard programming language used to create, store, retrieve, update, and manage data in a relational database.
 
 SQL is used to:
-
-Create databases and tables
+*Create databases and tables
 Insert data
 Retrieve data
 Update data
@@ -33,7 +32,7 @@ Used in Data Analysis, Web Development, Banking, Healthcare, and E-commerce
 
 
 
-Database Concepts
+**Database Concepts**
 
 A database is an organized collection of related data that can be easily stored, accessed, and managed.
 
