@@ -160,17 +160,17 @@ Better performance
 Suitable for large applications
 
 Difference Between DBMS and RDBMS
-Feature	DBMS	RDBMS
-Full Form	Database Management System	Relational Database Management System
-Data Storage	Files or Tables	Tables
-Relationships	Not supported	Supported
-Primary Key	Optional	Required
-Foreign Key	Not supported	Supported
-Normalization	Limited	Fully supported
-Security	Less	High
-Redundancy	More	Less
-SQL Support	Limited	Full SQL Support
-Example	Microsoft Access	MySQL, Oracle, SQL Server
+Feature	                            DBMS	                                       RDBMS
+Full Form	               Database Management System	               Relational Database Management System
+Data Storage	                Files or Tables                                  	Tables
+Relationships                  Not supported	                                 Supported
+Primary Key	                     Optional	                                     Required
+Foreign Key	                   Not supported	                                 Supported
+Normalization	                     Limited	                                Fully supported
+Security	                          Less	                                       High
+Redundancy	                        More	                                       Less
+SQL Support	                       Limited                                  	Full SQL Support
+Example	                      Microsoft Access                          	MySQL, Oracle, SQL Server
 
 
 Popular Databases
