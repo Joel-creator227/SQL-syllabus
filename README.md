@@ -2,8 +2,6 @@
 
 SQL
 
-What is SQL?
-
 SQL (Structured Query Language) is a standard programming language used to create, store, retrieve, update, and manage data in a relational database.
 
 SQL is used to:
