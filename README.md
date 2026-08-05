@@ -3,15 +3,18 @@
 **SQL**
 
 SQL (Structured Query Language) is a standard programming language used to create, store, retrieve, update, and manage data in a relational database.
-
 SQL is used to:
 
-*Create databases and tables
-Insert data
-Retrieve data
-Update data
-Delete data
-Manage users and permissions
+*Create databases and tables:
+           Insert data
+           
+           Retrieve data
+           
+           Update data
+           
+           Delete data
+           
+           Manage users and permissions
 Example
 
 Suppose you have a Student table.
@@ -160,17 +163,28 @@ Better performance
 Suitable for large applications
 
 Difference Between DBMS and RDBMS
+
 Feature	                            DBMS	                                       RDBMS
-Full Form	               Database Management System	               Relational Database Management System
-Data Storage	                Files or Tables                                  	Tables
-Relationships                  Not supported	                                 Supported
-Primary Key	                     Optional	                                     Required
-Foreign Key	                   Not supported	                                 Supported
-Normalization	                     Limited	                                Fully supported
-Security	                          Less	                                       High
-Redundancy	                        More	                                       Less
-SQL Support	                       Limited                                  	Full SQL Support
-Example	                      Microsoft Access                          	MySQL, Oracle, SQL Server
+
+      Full Form	               Database Management System	               Relational Database Management System
+      
+      Data Storage	           Files or Tables                           Tables
+      
+      Relationships            Not supported	                           Supported
+      
+      Primary Key	             Optional	                                 Required
+      
+      Foreign Key	             Not supported	                           Supported
+      
+      Normalization	           Limited	                                 Fully supported
+      
+      Security	               Less	                                     High
+      
+      Redundancy	             More	                                     Less
+       
+      SQL Support	             Limited                                   Full SQL Support
+      
+      Example	                 Microsoft Access                          	MySQL, Oracle, SQL Server
 
 
 Popular Databases
@@ -255,38 +269,5 @@ SQL Server	Microsoft	Commercial	Business Applications
 Oracle Database	Oracle	Commercial	Large Enterprises
 
 
-Installing MySQL and MySQL Workbench (Windows)
 
-Step 1: Download MySQL Community Server
-Visit the MySQL website.
-Download MySQL Community Server for Windows.
-Run the installer.
-Step 2: Choose Setup Type
-
-Select Developer Default (recommended for learners).
-
-Step 3: Install Components
-
-The installer will install:
-
-MySQL Server
-MySQL Workbench
-MySQL Shell
-Connectors
-
-Click Execute and wait for the installation to finish.
-
-Step 4: Configure MySQL Server
-Standalone Server
-Port: 3306 (default)
-Authentication: Strong Password Encryption
-Set a password for the root user (remember it)
-Step 5: Finish Installation
-
-Click Execute → Finish.
-
-Step 6: Open MySQL Workbench
-Launch MySQL Workbench.
-Click the Local instance MySQL80 connection (or the connection you created).
-Enter the root password.
 You are now connected to the database.
